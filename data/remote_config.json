@@ -1,0 +1,13 @@
+{
+  "featuredPresetIds": [
+    "teleport_01",
+    "anime_filter_02",
+    "dance_challenge_13",
+    "meme_reaction_18",
+    "avatar_3d_07"
+  ],
+  "paywallEnabled": true,
+  "watermarkEnabled": true,
+  "defaultRegion": "US"
+}
+
